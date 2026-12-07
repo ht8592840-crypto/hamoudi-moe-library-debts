@@ -1,52 +1,67 @@
-﻿<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>حمودي مو ابتكار | منصة التطبيقات</title>
-    <meta
-      name="description"
-      content="منصة حمودي مو ابتكار لعرض وتوزيع تطبيقات آمنة ومميزة، تبدأ بتطبيق دفتر ديون المكتبة مع دعم تحديثات مستقبلية وتحميل APK مباشر."
-    />
-    <meta name="theme-color" content="#0c7a5e" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#101a30" />
+    <meta name="author" content="حمودي مو ابتكار" />
+    <meta name="robots" content="index, follow" />
+    <meta name="description" content="Dinar من حمودي مو ابتكار: تطبيق عملي لإدارة ديون العملاء وتسجيل التسديدات ومتابعة المبالغ المتبقية." data-i18n-content="meta_description" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_UG" />
+    <meta property="og:title" content="Dinar | حمودي مو ابتكار" data-i18n-content="document_title" />
+    <meta property="og:description" content="Dinar من حمودي مو ابتكار: تطبيق عملي لإدارة ديون العملاء وتسجيل التسديدات ومتابعة المبالغ المتبقية." data-i18n-content="meta_description" />
+    <meta property="og:url" content="https://ht8592840-crypto.github.io/hamoudi-moe-library-debts/" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://ht8592840-crypto.github.io/hamoudi-moe-library-debts/" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📚%3C/text%3E%3C/svg%3E" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
+    <title data-i18n="document_title">Dinar | حمودي مو ابتكار</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Dinar",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "حمودي مو ابتكار", "url": "https://ht8592840-crypto.github.io/hamoudi-moe-library-debts/" },
+        "downloadUrl": "https://ht8592840-crypto.github.io/hamoudi-moe-library-debts/downloads/dinar-release.apk"
+      }
+    </script>
   </head>
   <body>
     <div class="page-shell">
       <header class="topbar">
         <div class="container nav-wrap">
-          <a href="#home" class="brand" aria-label="حمودي مو ابتكار">📚 حمودي مو ابتكار</a>
+          <a class="brand" href="#home" aria-label="حمودي مو ابتكار"><span class="brand-mark" aria-hidden="true">📚</span> حمودي مو ابتكار</a>
           <nav class="nav" aria-label="التنقل الرئيسي">
-            <a href="index.html" data-i18n="nav_home">الرئيسية</a>
+            <a href="#apps" data-i18n="nav_app">التطبيق</a>
+            <a href="#features" data-i18n="nav_features">المزايا</a>
+            <a href="#security" data-i18n="nav_security">الخصوصية والأمان</a>
+            <a href="#updates" data-i18n="nav_updates">التحديثات</a>
+            <a href="#install" data-i18n="nav_install">التثبيت</a>
             <a href="about.html" data-i18n="nav_about">من نحن</a>
             <a href="services.html" data-i18n="nav_services">الخدمات</a>
-            <a href="#apps" data-i18n="nav_apps">التطبيقات</a>
-            <a href="#security" data-i18n="nav_security">الأمان</a>
-            <a href="#updates" data-i18n="nav_updates">التحديثات</a>
             <a href="contact.html" data-i18n="nav_contact">تواصل</a>
           </nav>
           <div class="nav-actions">
-            <div class="lang-switcher" aria-label="تبديل اللغة">
-              <button class="lang-btn active" type="button" data-lang="ar">AR</button>
-              <button class="lang-btn" type="button" data-lang="en">EN</button>
-            </div>
-            <button class="theme-toggle" type="button" aria-label="تبديل وضع اللون">
-              <span class="theme-icon">☀️</span>
-            </button>
+            <label class="sr-only" for="languageSelect" data-i18n="language_label">اختيار اللغة</label>
+            <select id="languageSelect" class="language-select" aria-label="Language">
+              <option value="ar">العربية</option>
+              <option value="en">English</option>
+              <option value="fr">Français</option>
+              <option value="sw">Kiswahili</option>
+              <option value="lg">Luganda</option>
+              <option value="es">Español</option>
+              <option value="pt">Português</option>
+            </select>
+            <button class="theme-toggle" type="button" aria-label="Toggle color theme"><span class="theme-icon">☾</span></button>
           </div>
-          <a
-            class="button button-primary header-btn"
-            href="https://ht8592840-crypto.github.io/hamoudi-moe-library-debts/app-release.apk"
-            target="_blank"
-            rel="noopener"
-            data-i18n="download_now"
-          >
-            تحميل التطبيق الآن (APK)
-          </a>
+          <a class="button button-primary header-btn download-link" href="downloads/dinar-release.apk" download="Dinar.apk" data-i18n="download">تنزيل Dinar</a>
         </div>
       </header>
 
@@ -54,230 +69,177 @@
         <section class="hero">
           <div class="container hero-grid">
             <div class="hero-copy">
-              <span class="pill" data-i18n="hero_badge">منصة تطبيقات آمنة ومهيأة للنجاح</span>
-              <h1 data-i18n="hero_title">ننشئ تطبيقات عملية، موثوقة، وسريعة… وموجهة لتلبية احتياجاتك اليومية.</h1>
-              <p data-i18n="hero_text">
-                موقع حمودي مو ابتكار هو منصة مركزية لعرض تطبيقاتنا، مع تصميم فاخر، أمان عالي، وتحديثات مستمرة لضمان
-                تجربة تحميل موثوقة وآمنة للمستخدمين.
-              </p>
-
+              <span class="pill"><span class="live-dot"></span><span data-i18n="hero_badge">إدارة أبسط لأعمالك اليومية</span></span>
+              <h1 data-i18n="hero_title">ديون عملائك واضحة، وتسديداتهم تحت السيطرة.</h1>
+              <p data-i18n="hero_text">Dinar دفتر رقمي يساعدك على تنظيم حسابات العملاء، وتسجيل الدفعات، ومعرفة المبلغ المتبقي بسرعة وسهولة.</p>
               <div class="cta-row">
-                <a
-                  class="button button-primary large"
-                  href="https://ht8592840-crypto.github.io/hamoudi-moe-library-debts/app-release.apk"
-                  target="_blank"
-                  rel="noopener"
-                  data-i18n="download_now"
-                >
-                  تحميل التطبيق الآن (APK)
-                </a>
-                <a class="button button-secondary large" href="#apps" data-i18n="browse_apps">استعراض التطبيقات</a>
+                <a class="button button-primary large download-link" href="downloads/dinar-release.apk" download="Dinar.apk"><span data-i18n="download">تنزيل Dinar</span><span aria-hidden="true">↓</span></a>
+                <a class="button button-secondary large" href="#features" data-i18n="explore">اكتشف المزايا</a>
               </div>
-
-              <div class="hero-stats">
-                <div><strong>100%</strong><span data-i18n="stat_security">أمان</span></div>
-                <div><strong>Fast</strong><span data-i18n="stat_speed">أداء سريع</span></div>
-                <div><strong>24/7</strong><span data-i18n="stat_support">دعم مستمر</span></div>
-              </div>
+              <p class="hero-note"><span data-i18n="hero_note">ملف APK مباشر لنظام Android · الإصدار </span><span data-version-name>1.0.1</span></p>
             </div>
-
-            <div class="hero-visual" aria-label="واجهة تطبيق دفتر ديون المكتبة">
-              <div class="device-card">
-                <div class="device-header">
-                  <span>9:41</span>
-                  <span>📱</span>
-                </div>
-                <div class="mini-app">
-                  <div class="mini-head">
-                    <span>إجمالي الديون</span>
-                    <strong>4200 ر.س</strong>
-                  </div>
-                  <ul>
-                    <li>
-                      <span>أحمد</span>
-                      <strong class="warn">1200</strong>
-                    </li>
-                    <li>
-                      <span>سارة</span>
-                      <strong class="ok">800</strong>
-                    </li>
-                    <li>
-                      <span>محمود</span>
-                      <strong class="warn">2200</strong>
-                    </li>
-                  </ul>
-                </div>
-                <div class="mini-metrics">
-                  <div>
-                    <strong>96%</strong>
-                    <small>مراقبة دقيقة</small>
-                  </div>
-                  <div>
-                    <strong>24/7</strong>
-                    <small>تتبع مستمر</small>
-                  </div>
+            <div class="hero-visual" aria-label="Illustrative Dinar app preview">
+              <div class="glow-orb"></div>
+              <div class="phone phone-back" aria-hidden="true">
+                <div class="phone-screen">
+                  <div class="screen-top"><span>‹</span><span data-i18n="mock_customer">حساب العميل</span><span>•••</span></div>
+                  <div class="balance-card"><small data-i18n="mock_remaining">المبلغ المتبقي</small><strong>UGX 120,000</strong><span data-i18n="mock_due">موعد السداد · 24 نوفمبر</span></div>
+                  <div class="mock-row"><span class="mock-icon">↗</span><span><b data-i18n="mock_payment">دفعة مسجلة</b><small>UGX 50,000</small></span><i>−</i></div>
+                  <div class="mock-row"><span class="mock-icon gold">＋</span><span><b data-i18n="mock_debt">مبلغ مضاف</b><small>UGX 170,000</small></span><i>+</i></div>
                 </div>
               </div>
+              <div class="phone phone-front">
+                <div class="phone-camera"></div>
+                <div class="phone-screen">
+                  <div class="screen-top"><span>9:41</span><span class="screen-brand">Dinar</span><span>•••</span></div>
+                  <div class="greeting"><small data-i18n="mock_greeting">مرحباً بك</small><strong data-i18n="mock_book">دفتر ديونك</strong></div>
+                  <div class="total-card"><span data-i18n="mock_total">إجمالي المبالغ المتبقية</span><strong>UGX 840,000</strong><div><span class="tiny-dot"></span><span data-i18n="mock_updated">ملخص حساباتك</span></div></div>
+                  <div class="list-title"><b data-i18n="mock_recent">أحدث الحسابات</b><span data-i18n="mock_all">عرض الكل</span></div>
+                  <div class="customer-row"><span class="avatar">JM</span><span><b>James M.</b><small data-i18n="mock_customer_label">عميل · آخر تحديث اليوم</small></span><strong>120k</strong></div>
+                  <div class="customer-row"><span class="avatar avatar-teal">AK</span><span><b>Amina K.</b><small data-i18n="mock_customer_label">عميل · آخر تحديث اليوم</small></span><strong>75k</strong></div>
+                  <div class="phone-tab"><span>⌂</span><span>＋</span><span>◷</span><span>☰</span></div>
+                </div>
+              </div>
+              <div class="floating-note"><span class="note-check">✓</span><span><b data-i18n="mock_recorded">تم تسجيل الدفعة</b><small data-i18n="mock_recorded_note">تم تحديث المتبقي</small></span></div>
+              <p class="visual-caption" data-i18n="visual_caption">تصميم توضيحي للواجهة · قد يختلف عن التطبيق</p>
             </div>
           </div>
         </section>
 
-        <section class="trust-strip" id="security">
+        <section class="trust-strip" aria-label="Product highlights">
           <div class="container trust-row">
-            <div class="trust-item"><span>✓</span><p data-i18n="trust_safe">آمن 100% وخالٍ من الفيروسات</p></div>
-            <div class="trust-item"><span>✓</span><p data-i18n="trust_private">حفظ البيانات محلياً بدون خوادم خارجية</p></div>
-            <div class="trust-item"><span>✓</span><p data-i18n="trust_fast">سريع وخفيف الأداء</p></div>
+            <div class="trust-item"><span class="trust-symbol">01</span><div><b data-i18n="trust_debts">حسابات مرتبة</b><small data-i18n="trust_debts_note">سجل لكل عميل</small></div></div>
+            <div class="trust-item"><span class="trust-symbol">02</span><div><b data-i18n="trust_payments">دفعات واضحة</b><small data-i18n="trust_payments_note">تابع كل تسديد</small></div></div>
+            <div class="trust-item"><span class="trust-symbol">03</span><div><b data-i18n="trust_simple">خطوات بسيطة</b><small data-i18n="trust_simple_note">مصمم للاستخدام اليومي</small></div></div>
           </div>
         </section>
 
-        <section class="apps-section" id="apps">
+        <section class="app-section section-pad" id="apps">
+          <div class="container app-feature">
+            <div class="app-copy">
+              <span class="section-badge" data-i18n="app_badge">تطبيقنا</span>
+              <h2><span>Dinar</span><br /><span data-i18n="app_title">دفتر الديون</span></h2>
+              <p data-i18n="app_description">نظّم ديون العملاء من مكان واحد. أضف الحسابات، سجّل التسديدات، وتابع الرصيد المتبقي بطريقة عملية وواضحة.</p>
+              <ul class="check-list">
+                <li data-i18n="benefit_customers">إدارة سجلات العملاء وأرصدتهم</li>
+                <li data-i18n="benefit_payments">تسجيل التسديدات ومراجعة سجلها</li>
+                <li data-i18n="benefit_balance">معرفة المبالغ المتبقية بسهولة</li>
+                <li data-i18n="benefit_easy">واجهة بسيطة للاستخدام اليومي</li>
+              </ul>
+              <div class="app-meta">
+                <div><small data-i18n="version_label">الإصدار</small><b data-version-name>1.0.1</b></div>
+                <div><small data-i18n="build_label">تاريخ إنشاء الملف</small><b data-build-date>2026-11-23</b></div>
+                <div><small data-i18n="platform_label">النظام</small><b>Android</b></div>
+              </div>
+              <a class="button button-primary large download-link" href="downloads/dinar-release.apk" download="Dinar.apk"><span data-i18n="download">تنزيل Dinar</span><span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="app-illustration" aria-label="Illustrative customer balance screen">
+              <div class="ledger-card">
+                <div class="ledger-heading"><span class="ledger-avatar">JM</span><div><b>James M.</b><small data-i18n="ledger_customer">حساب العميل</small></div><span class="ledger-menu">•••</span></div>
+                <div class="ledger-balance"><small data-i18n="ledger_outstanding">المتبقي</small><strong>UGX 120,000</strong></div>
+                <div class="ledger-line"><span data-i18n="ledger_original">المبلغ الأصلي</span><b>UGX 170,000</b></div>
+                <div class="ledger-line"><span data-i18n="ledger_paid">المسدّد</span><b class="paid-value">− UGX 50,000</b></div>
+                <div class="ledger-divider"></div>
+                <div class="ledger-entry"><span class="entry-mark">↘</span><div><b data-i18n="ledger_entry">دفعة نقدية</b><small data-i18n="ledger_today">اليوم · 10:30 ص</small></div><strong>−50k</strong></div>
+                <div class="ledger-entry"><span class="entry-mark entry-gold">＋</span><div><b data-i18n="ledger_purchase">مستلزمات متجر</b><small data-i18n="ledger_yesterday">أمس · 4:15 م</small></div><strong>+170k</strong></div>
+                <div class="ledger-action" data-i18n="ledger_action">＋ إضافة سجل جديد</div>
+              </div>
+              <div class="illustration-caption"><span>✦</span><span data-i18n="illustration_note">مثال بصري توضيحي، وليس لقطة شاشة فعلية</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="features-section section-pad" id="features">
           <div class="container">
             <div class="section-heading">
-              <span class="section-badge" data-i18n="apps_badge">التطبيقات</span>
-              <h2 data-i18n="apps_title">منصة متعددة التطبيقات</h2>
+              <span class="section-badge" data-i18n="features_badge">مصمم لأعمالك</span>
+              <h2 data-i18n="features_title">كل حساب أوضح. كل دفعة أسهل.</h2>
+              <p data-i18n="features_intro">الأدوات الأساسية التي تحتاجها لمتابعة ديون عملائك من دون تعقيد.</p>
             </div>
-
-            <div class="app-grid" id="appGrid"></div>
+            <div class="feature-grid">
+              <article class="feature-card"><span class="feature-icon">♙</span><h3 data-i18n="feature_customers">ملف لكل عميل</h3><p data-i18n="feature_customers_text">اجمع رصيد العميل وسجلاته في مكان منظم يسهل الرجوع إليه.</p></article>
+              <article class="feature-card"><span class="feature-icon">↗</span><h3 data-i18n="feature_payments">تسجيل التسديدات</h3><p data-i18n="feature_payments_text">سجّل الدفعة وارجع إلى سجل الحركات لمراجعة الحساب.</p></article>
+              <article class="feature-card"><span class="feature-icon">◎</span><h3 data-i18n="feature_balance">رصيد متبقٍ واضح</h3><p data-i18n="feature_balance_text">تابع ما تم تسديده وما يزال مستحقاً لكل عميل.</p></article>
+              <article class="feature-card"><span class="feature-icon">✦</span><h3 data-i18n="feature_simple">سهل الاستخدام</h3><p data-i18n="feature_simple_text">أضف السجلات وراجعها بخطوات واضحة مصممة لروتين العمل.</p></article>
+            </div>
           </div>
         </section>
 
-        <section class="updates-section" id="updates">
+        <section class="security-section section-pad" id="security">
+          <div class="container security-panel">
+            <div class="security-art"><div class="shield">⌑</div><span class="security-orbit orbit-one"></span><span class="security-orbit orbit-two"></span></div>
+            <div class="security-copy">
+              <span class="section-badge" data-i18n="security_badge">الخصوصية والأمان</span>
+              <h2 data-i18n="security_title">معلوماتك تستحق الوضوح.</h2>
+              <p data-i18n="security_text">وفق المعلومات المتاحة عن التطبيق، تُستخدم خدمات Firebase لتسجيل الدخول ومزامنة بيانات الدفتر مع حساب المستخدم. وقد تُحفظ بعض الإعدادات، مثل قفل PIN، على الجهاز. راجع سياسة الخصوصية للتفاصيل والحدود المعروفة.</p>
+              <a class="text-link" href="privacy.html"><span data-i18n="privacy_link">اقرأ سياسة الخصوصية</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </section>
+
+        <section class="updates-section section-pad" id="updates">
           <div class="container update-panel">
             <div class="update-copy">
-              <span class="section-badge" data-i18n="updates_badge">نظام التحديثات</span>
-              <h2 data-i18n="updates_title">فحص الإصدار والتحديثات الآمنة</h2>
+              <span class="section-badge" data-i18n="updates_badge">الإصدار الحالي</span>
+              <h2 data-i18n="updates_title">ابقَ على اطلاع بالإصدار المتاح.</h2>
+              <p data-i18n="updates_intro">تفاصيل النسخة تُقرأ من سجل الإصدار المنشور مع الموقع.</p>
             </div>
-
             <div class="update-card">
-              <div class="version-top">
-                <span data-i18n="current_version">الإصدار الحالي</span>
-                <strong id="versionName">1.0.0</strong>
-              </div>
-              <p id="releaseNotes">الإصدار الأول والحدث من تطبيق دفتر ديون المكتبة</p>
+              <div class="version-top"><span data-i18n="version_label">الإصدار</span><strong data-version-name>1.0.1</strong></div>
+              <div class="release-row"><span data-i18n="build_label">تاريخ إنشاء الملف</span><b data-build-date>2026-11-23</b></div>
+              <p id="releaseNotes" data-i18n="release_notes_pending">لا تتوفر تفاصيل تغييرات الإصدار حالياً.</p>
               <div class="update-actions">
-                <a id="updateLink" class="button button-primary small" href="https://ht8592840-crypto.github.io/hamoudi-moe-library-debts/app-release.apk" target="_blank" rel="noopener" data-i18n="update_now">تحديث الآن</a>
-                <button id="checkUpdateBtn" class="button button-secondary small" type="button" data-i18n="check_updates">فحص التحديثات</button>
+                <a id="updateLink" class="button button-primary small download-link" href="downloads/dinar-release.apk" download="Dinar.apk"><span data-i18n="download_latest">تنزيل أحدث نسخة</span><span aria-hidden="true">↓</span></a>
+                <button id="checkUpdateBtn" class="button button-secondary small" type="button" data-i18n="check_updates">تحديث معلومات الإصدار</button>
               </div>
-              <div id="updateStatus" class="status status-default" data-i18n="checking_updates">جاري فحص التحديثات...</div>
+              <div id="updateStatus" class="status status-default" role="status" aria-live="polite" data-i18n="update_ready">معلومات الإصدار جاهزة.</div>
             </div>
           </div>
         </section>
 
-        <section class="features-section">
+        <section class="install-section section-pad" id="install">
           <div class="container">
-            <div class="section-heading">
-              <span class="section-badge" data-i18n="features_badge">الميزات</span>
-              <h2 data-i18n="features_title">تصميم متميز يخدم تجربة المستخدم وتحقيق الثقة</h2>
-            </div>
-
-            <div class="feature-grid">
-              <article class="feature-card">
-                <div class="feature-icon">🔒</div>
-                <h3>أمان وخصوصية</h3>
-                <p>كل سجل وديون المستخدم محفوظ داخل الهاتف، دون الحاجة لخوادم خارجية أو مخاطر غير ضرورية.</p>
-              </article>
-              <article class="feature-card">
-                <div class="feature-icon">⚡</div>
-                <h3>أداء سريع</h3>
-                <p>واجهات خفيفة وسريعة، مع تجربة استخدام سلسة ومريحة عبر جميع الأجهزة.</p>
-              </article>
-              <article class="feature-card">
-                <div class="feature-icon">📦</div>
-                <h3>قابلية التوسع</h3>
-                <p>هيكل الموقع مصمم بشكل مرن لإضافة تطبيقات جديدة بسهولة في أي وقت.</p>
-              </article>
-              <article class="feature-card">
-                <div class="feature-icon">📲</div>
-                <h3>تحميل مباشر</h3>
-                <p>روابط APK مباشرة وسريعة، مع ضمان للمتصفح والعميل بأن التنزيل موثوق وآمن.</p>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section class="install-section" id="install">
-          <div class="container install-box">
-            <div class="section-heading text-start">
-              <span class="section-badge" data-i18n="install_badge">دليل سريع</span>
-              <h2 data-i18n="install_title">طريقة تثبيت تطبيق APK على هاتف الأندرويد</h2>
-            </div>
-
-            <ol class="steps">
-              <li>
-                <span>1</span>
-                <div>
-                  <h3>اضغط على زر التحميل</h3>
-                  <p>اضغط على زر “تحميل التطبيق الآن (APK)” الموجود في أعلى الصفحة أو في قسم التطبيقات.</p>
-                </div>
-              </li>
-              <li>
-                <span>2</span>
-                <div>
-                  <h3>فعّل التثبيت من مصادر غير معروفة</h3>
-                  <p>في حال ظهور تنبيه، اختر السماح أو تأكيد التثبيت من هذا المصدر.</p>
-                </div>
-              </li>
-              <li>
-                <span>3</span>
-                <div>
-                  <h3>افتح الملف بعد اكتمال التنزيل</h3>
-                  <p>انتقل إلى مدير التنزيلات ثم اضغط على ملف APK لبدء التثبيت.</p>
-                </div>
-              </li>
-              <li>
-                <span>4</span>
-                <div>
-                  <h3>ابدأ التطبيق</h3>
-                  <p>بمجرد اكتمال التثبيت، اضغط على التطبيق وقم بفتح التطبيق مباشرة.</p>
-                </div>
-              </li>
+            <div class="section-heading"><span class="section-badge" data-i18n="install_badge">دليل التثبيت</span><h2 data-i18n="install_title">ابدأ باستخدام Dinar في خطوات قليلة.</h2><p data-i18n="install_intro">حمّل ملف APK وثبّته على جهاز Android الخاص بك.</p></div>
+            <ol class="install-grid">
+              <li><span class="step-number">01</span><span class="step-art">↓</span><h3 data-i18n="step_download">نزّل ملف التطبيق</h3><p data-i18n="step_download_text">اضغط على زر التنزيل وانتظر اكتمال ملف Dinar.apk.</p></li>
+              <li><span class="step-number">02</span><span class="step-art">⚙</span><h3 data-i18n="step_allow">اسمح بالتثبيت</h3><p data-i18n="step_allow_text">إذا طلب Android ذلك، اسمح للمتصفح أو مدير الملفات بتثبيت هذا الملف.</p></li>
+              <li><span class="step-number">03</span><span class="step-art">▣</span><h3 data-i18n="step_open">افتح الملف</h3><p data-i18n="step_open_text">افتح الملف من التنزيلات واتبع تعليمات التثبيت على الشاشة.</p></li>
+              <li><span class="step-number">04</span><span class="step-art">✦</span><h3 data-i18n="step_start">ابدأ التنظيم</h3><p data-i18n="step_start_text">افتح التطبيق واتبع خطواته لبدء إدارة حسابات العملاء.</p></li>
             </ol>
           </div>
         </section>
 
-        <section class="faq-section" id="faq">
-          <div class="container faq-box">
-            <div class="section-heading">
-              <span class="section-badge" data-i18n="faq_badge">الأسئلة الشائعة</span>
-              <h2 data-i18n="faq_title">معلومات مهمة للمستخدمين</h2>
-            </div>
-
+        <section class="faq-section section-pad" id="faq">
+          <div class="container faq-layout">
+            <div class="section-heading text-start"><span class="section-badge" data-i18n="faq_badge">الأسئلة الشائعة</span><h2 data-i18n="faq_title">إجابات سريعة قبل التنزيل.</h2><p data-i18n="faq_intro">للمزيد من التفاصيل، تواصل معنا أو راجع سياسة الخصوصية.</p></div>
             <div class="faq-list">
-              <details open>
-                <summary>هل التطبيق آمن؟</summary>
-                <p>نعم، التصميم يركز على السلامة وخصوصية البيانات، مع حفظ السجلات وتسجيلات الديون داخل الهاتف فقط.</p>
-              </details>
-              <details>
-                <summary>هل يمكن تحديث التطبيق لاحقاً؟</summary>
-                <p>نعم، الموقع يدعم نظام فحص التحديثات عبر ملف version.json، ويمكن ربط التطبيق لاحقاً بتنبيه تحديث مباشر.</p>
-              </details>
-              <details>
-                <summary>هل الموقع مناسب لجميع الأجهزة؟</summary>
-                <p>نعم، الموقع متجاوب بالكامل مع الهواتف واللوحي وأجهزة الكمبيوتر.</p>
-              </details>
+              <details><summary data-i18n="faq_q1">ما وظيفة Dinar؟</summary><p data-i18n="faq_a1">يساعدك على إدارة حسابات العملاء، تسجيل الديون والتسديدات، ومتابعة الرصيد المتبقي.</p></details>
+              <details><summary data-i18n="faq_q2">هل البيانات محلية أم تتم مزامنتها؟</summary><p data-i18n="faq_a2">المعلومات المتاحة تشير إلى استخدام Firebase Authentication وCloud Firestore للحسابات ومزامنة بيانات الدفتر. راجع سياسة الخصوصية للتفاصيل.</p></details>
+              <details><summary data-i18n="faq_q3">كيف أثبّت ملف APK؟</summary><p data-i18n="faq_a3">نزّل الملف، وافتحه من التنزيلات، ثم اسمح بالتثبيت عند طلب Android واتبع التعليمات.</p></details>
+              <details><summary data-i18n="faq_q4">هل التطبيق متاح على Google Play؟</summary><p data-i18n="faq_a4">ليس حالياً. يمكن تنزيل نسخة APK من هذا الموقع، وسيُعلن عن توفر Google Play عند نشره هناك.</p></details>
             </div>
+          </div>
+        </section>
+
+        <section class="contact-section section-pad" id="contact">
+          <div class="container contact-panel">
+            <div><span class="section-badge" data-i18n="contact_badge">نحن هنا للمساعدة</span><h2 data-i18n="contact_title">هل لديك سؤال عن التطبيق؟</h2><p data-i18n="contact_text">تواصل معنا عبر البريد الإلكتروني أو واتساب.</p></div>
+            <div class="contact-actions"><a class="button button-primary" href="mailto:ht8592840@gmail.com" data-i18n="email_us">راسلنا بالبريد</a><a class="button button-secondary" href="https://wa.me/256749961480" target="_blank" rel="noopener" data-i18n="whatsapp_us">تواصل عبر واتساب</a></div>
           </div>
         </section>
       </main>
 
       <footer class="site-footer">
         <div class="container footer-wrap">
-          <p>© <span id="year"></span> حمودي مو ابتكار · جميع الحقوق محفوظة</p>
-          <a href="mailto:ht8592840@gmail.com">ht8592840@gmail.com</a>
+          <div><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">📚</span> حمودي مو ابتكار</a><p data-i18n="footer_note">أدوات عملية لأعمال يومية أسهل.</p></div>
+          <div class="footer-links"><a href="privacy.html" data-i18n="privacy_link">سياسة الخصوصية</a><a href="about.html" data-i18n="nav_about">من نحن</a><a href="services.html" data-i18n="nav_services">الخدمات</a><a href="contact.html" data-i18n="nav_contact">تواصل</a></div>
+          <div class="footer-contact"><a href="mailto:ht8592840@gmail.com">ht8592840@gmail.com</a><a href="https://wa.me/256749961480" target="_blank" rel="noopener">+256 749 961 480</a></div>
+          <p class="play-note"><span class="play-dot"></span><span data-i18n="play_soon">قريباً على Google Play</span></p>
+          <p class="copyright">© <span id="year"></span> حمودي مو ابتكار · <span data-i18n="rights">جميع الحقوق محفوظة</span></p>
         </div>
       </footer>
     </div>
-
-    <a
-      class="whatsapp-float"
-      href="https://wa.me/256749961480?text=%D9%85%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D9%8A%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D9%84%D8%AF%D8%B9%D9%85%20%D9%88%D8%A7%D9%84%D8%86%D8%A7%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%82%D8%8A%20%D9%88%D8%A7%D9%84%D8%8C%D8%81%D9%80%D9%8A%D9%85%20%D9%81%D9%84%D8%85%20%D8%A7%D9%84%D9%85%D9%87%20%D8%A5%D8%B3%D8%AA%D9%81%D8%A7%D8%82%D8%A7%D8%95%D9%8A%20%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D9%82%20%D9%88%D8%A7%D9%84%D8%AF%D8%B9%D9%85%D8%8C%D9%84%20%D8%8A%D9%84%D8%AA%D9%82%D9%8A%20%D8%A7%D9%84%D8%84%D8%B1%D9%89%20%D8%A7%D9%84%D9%86%D8%A7%D8%B1%D8%AF%20%D9%88%D9%84%D8%84%D8%B4%D9%83%D8%8A%D8%8C%20%D9%88%D8%A7%D9%84%D8%8A%D8%8E%D8%89%D8%A9%20%D8%A7%D9%84%D8%95%D8%A7%D8%B1%D8%AA%D8%A9."
-      target="_blank"
-      rel="noopener"
-      aria-label="تواصل عبر واتساب"
-    >
-      WhatsApp
-    </a>
-
+    <a class="whatsapp-float" href="https://wa.me/256749961480" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
     <script src="script.js"></script>
   </body>
 </html>

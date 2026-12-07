@@ -1,6 +1,16 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "downloadUrl": "https://ht8592840-crypto.github.io/hamoudi-moe-library-debts/app-release.apk",
-  "releaseNotes": "الإصدار الأول والحدث من تطبيق دفتر ديون المكتبة"
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "releaseDate": null,
+  "buildDate": "2026-11-23",
+  "downloadUrl": "downloads/dinar-release.apk",
+  "releaseNotes": {
+    "ar": "لم تُقدَّم تفاصيل تغييرات هذا الإصدار.",
+    "en": "Change details for this version have not been provided.",
+    "fr": "Aucun détail de modification n’a été communiqué pour cette version.",
+    "sw": "Maelezo ya mabadiliko ya toleo hili hayajatolewa.",
+    "lg": "Ebikwata ku nkyukakyuka za version eno tebinnaba kuweebwa.",
+    "es": "No se han proporcionado detalles de cambios para esta versión.",
+    "pt": "Não foram fornecidos detalhes das alterações desta versão."
+  }
 }

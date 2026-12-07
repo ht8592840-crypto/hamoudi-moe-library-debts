@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>تواصل معنا | حمودي مو ابتكار</title>
+    <title data-i18n="contact_document_title">تواصل معنا | حمودي مو ابتكار</title>
     <meta
       name="description"
-      content="تواصل مع حمودي مو ابتكار لطلب موقع، تطبيق، أو خدمة برمجية مخصصة."
+      content="تواصل مع حمودي مو ابتكار لطلب موقع، تطبيق، أو خدمة برمجية مخصصة." data-i18n-content="contact_meta"
     />
     <meta name="theme-color" content="#0c7a5e" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -27,30 +27,28 @@
             <a href="contact.html" data-i18n="nav_contact">تواصل</a>
           </nav>
           <div class="nav-actions">
-            <div class="lang-switcher" aria-label="تبديل اللغة">
-              <button class="lang-btn active" type="button" data-lang="ar">AR</button>
-              <button class="lang-btn" type="button" data-lang="en">EN</button>
-            </div>
+            <label class="sr-only" for="languageSelect" data-i18n="language_label">اختيار اللغة</label>
+            <select id="languageSelect" class="language-select" aria-label="Language"><option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option><option value="sw">Kiswahili</option><option value="lg">Luganda</option><option value="es">Español</option><option value="pt">Português</option></select>
             <button class="theme-toggle" type="button" aria-label="تبديل وضع اللون">
               <span class="theme-icon">☀️</span>
             </button>
           </div>
-          <a class="button button-primary header-btn" href="https://ht8592840-crypto.github.io/hamoudi-moe-library-debts/app-release.apk" target="_blank" rel="noopener" data-i18n="download_now">تحميل التطبيق الآن (APK)</a>
+          <a class="button button-primary header-btn" href="downloads/dinar-release.apk" download="Dinar.apk" data-i18n="download_now">تحميل التطبيق الآن (APK)</a>
         </div>
       </header>
 
       <main class="page-hero">
         <div class="container">
           <div class="page-breadcrumb">
-            <a href="index.html">الرئيسية</a>
+            <a href="index.html" data-i18n="nav_home">الرئيسية</a>
             <span> / </span>
-            <span>تواصل معنا</span>
+            <span data-i18n="nav_contact">تواصل معنا</span>
           </div>
 
           <div class="page-banner">
-            <span class="pill">تواصل</span>
-            <h1>لنبدأ مشروعك القادم مع فريق متخصص، سريع، وموثوق.</h1>
-            <p>هل تحتاج لتطبيق محلي، متجر إلكتروني، قائمة رقمية، أو نظام إدارة؟ ارسل لنا طلبك وسنعود إليك بسرعة.</p>
+            <span class="pill" data-i18n="contact_badge">تواصل</span>
+            <h1 data-i18n="contact_hero_title">لنبدأ مشروعك القادم مع فريق متخصص، سريع، وموثوق.</h1>
+            <p data-i18n="contact_hero_text">هل تحتاج لتطبيق محلي، متجر إلكتروني، قائمة رقمية، أو نظام إدارة؟ ارسل لنا طلبك وسنعود إليك بسرعة.</p>
           </div>
         </div>
       </main>
@@ -59,55 +57,55 @@
         <div class="container contact-grid">
           <article class="contact-card">
             <div class="feature-icon">📩</div>
-            <h3>معلومات التواصل</h3>
+            <h3 data-i18n="contact_info_title">معلومات التواصل</h3>
             <ul class="contact-list">
               <li>📱 <a href="https://wa.me/256749961480" target="_blank" rel="noopener">+256 749 961 480</a></li>
               <li>✉️ <a href="mailto:ht8592840@gmail.com">ht8592840@gmail.com</a></li>
-              <li>⏰ ساعات الاستجابة: من 9:00 صباحاً إلى 9:00 مساءً</li>
-              <li>🌍 الخدمة: محلية ودولية</li>
+              <li data-i18n="contact_hours">⏰ ساعات الاستجابة: من 9:00 صباحاً إلى 9:00 مساءً</li>
+              <li data-i18n="contact_coverage">🌍 الخدمة: محلية ودولية</li>
             </ul>
           </article>
 
           <article class="contact-card">
             <div class="feature-icon">💬</div>
-            <h3>أرسل طلبك</h3>
-            <form class="contact-form">
+            <h3 data-i18n="contact_form_title">أرسل طلبك</h3>
+            <form class="contact-form" id="contactForm">
               <div class="field">
-                <label for="name">الاسم</label>
-                <input id="name" type="text" placeholder="اكتب اسمك" />
+                <label for="name" data-i18n="contact_name">الاسم</label>
+                <input id="name" type="text" required placeholder="اكتب اسمك" data-i18n-placeholder="contact_name_placeholder" />
               </div>
               <div class="field">
-                <label for="email">البريد الإلكتروني</label>
+                <label for="email" data-i18n="contact_email">البريد الإلكتروني</label>
                 <input id="email" type="email" placeholder="example@email.com" />
               </div>
               <div class="field">
-                <label for="message">وصف المشروع</label>
-                <textarea id="message" rows="5" placeholder="اكتب تفاصيل المشروع أو الخدمة المطلوبة"></textarea>
+                <label for="message" data-i18n="contact_message">وصف المشروع</label>
+                <textarea id="message" rows="5" required placeholder="اكتب تفاصيل المشروع أو الخدمة المطلوبة" data-i18n-placeholder="contact_message_placeholder"></textarea>
               </div>
-              <button class="button button-primary" type="button">إرسال الطلب</button>
+              <button class="button button-primary" type="submit" data-i18n="contact_submit">إرسال الطلب</button>
             </form>
           </article>
         </div>
       </section>
 
       <div class="container page-cta">
-        <h2>تحتاج إلى مساعدة فورية؟</h2>
-        <p>يمكنك التواصل مباشرة عبر الواتساب للحصول على استشارة سريعة حول مشروعك.</p>
+        <h2 data-i18n="contact_cta_title">تحتاج إلى مساعدة فورية؟</h2>
+        <p data-i18n="contact_cta_text">يمكنك التواصل مباشرة عبر الواتساب للحصول على استشارة سريعة حول مشروعك.</p>
         <div class="cta-row">
           <a class="button button-primary large" href="https://wa.me/256749961480?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D9%8A%20%D8%A7%D8%B1%D8%8A%D8%8F%20%D8%B4%D8%B1%D9%83%20%D9%84%D8%AF%D8%B9%D9%87%20%D9%83%D8%8A%D9%81%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%85%20%D9%84%D9%85%D8%AF%D9%8A%D9%86%20%D8%A7%D9%84%D8%B1%D9%82%D8%A8%D9%8A%20%D9%84%D8%B0%D8%A7%D9%87%D9%8A%20%D9%84%D8%8A%20%D8%AA%D8%B1%D9%8A%D8%8F%20%D9%84%D9%85%D9%82%20%D9%84%D9%86%D8%A7%D8%B1%D9%8F." target="_blank" rel="noopener">تواصل عبر واتساب</a>
-          <a class="button button-secondary large" href="mailto:ht8592840@gmail.com">إرسال بريد إلكتروني</a>
+          <a class="button button-secondary large" href="mailto:ht8592840@gmail.com" data-i18n="email_us">إرسال بريد إلكتروني</a>
         </div>
       </div>
 
       <footer class="site-footer">
         <div class="container footer-wrap">
-          <p>© <span id="year"></span> حمودي مو ابتكار · جميع الحقوق محفوظة</p>
+          <p>© <span id="year"></span> حمودي مو ابتكار · <span data-i18n="rights">جميع الحقوق محفوظة</span></p>
           <a href="mailto:ht8592840@gmail.com">ht8592840@gmail.com</a>
         </div>
       </footer>
     </div>
 
-    <a class="whatsapp-float" href="https://wa.me/256749961480?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D9%8A%20%D8%A7%D8%B1%D8%8A%D8%8F%20%D8%B3%D8%B1%D9%8A%D8%B9%D8%A9%20%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D9%8A%20%D9%84%D8%AB%D8%88%D8%9A%D9%8A%20%D9%84%D8%AE%D8%80%D9%88%D8%AC%D8%A7%D8%AA%20%D8%A7%D9%84%D8%84%D8%A7%D8%B2%D9%85%D8%A9." target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">WhatsApp</a>
+    <a class="whatsapp-float" href="https://wa.me/256749961480" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">WhatsApp</a>
 
     <script src="script.js"></script>
   </body>
